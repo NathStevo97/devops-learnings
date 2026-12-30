@@ -1,0 +1,51 @@
+# 2.0 - Data Lakehouses and Data Intelligence
+
+## Data Lakehouses
+
+- Lakehouses spawned from two separate formats, data warehouses, and data lakes
+- **Data Warehouses**
+  - A structured repository that stores data from various sources in a well-organised manner
+  - Aims to provide a single source of truth for BI and analytics
+  - Data is cleaned, transformed, and integrated into a structure that is optimised
+  - **Strengths**
+    - Purpose-built for BI and reporting
+    - Meant to unify disparate systems
+    - HOuses structured, clean data with a standardised schema
+  - **Weaknesses**
+    - No support for semi or unstructured data
+    - Poor support for data science, AI and streaming use cases
+    - Uses closed and proprietary formats
+    - Expensive to scale
+- **Data Lakes**
+  - Unstructured or semi-structured data repository that allows for storage of vast amounts of raw data in their original format(s).
+  - Designed to ingest and store all kinds of data, regardless of whether structured or unstructured.
+  - Data can be stored without any predefined schema.
+  - Data lakes aim to act as the single source of truth for all data in an organisation.
+  - **Strengths**
+    - Can store any kind of data
+    - Inexpensive storage
+    - Reliable as a starting point for data storage
+    - Supports GenAI and streaming use cases
+  - **Weaknesses**
+    - Complex to set up
+    - Poor BI performance
+    - Can become unreliable data swamps
+    - Governance concerns
+    - Warehouses still required
+- **Warehouses vs Lakes**
+  - Whilst data warehouses and data lakes serve their own distinct purposes and could work together, this is not as straightforward as it may appear.
+  - Use cases are not supported across both options, for example Warehouses work well with BI and SQL analytics, but these are not supported as strongly by Lakes, which specialise in Data Science, ML, and streaming.
+  - Security and governance models also differ between the two, warehouses operating on table-based ACLs, whilst lakes utilise file and blob storage.
+  - Data may also need to be copied between the two, which can lead to disjointedness, duplication, and compatability issues.
+- **Data Lakehouse**
+  - One platform to consolidate the warehouse and lake, mitigating the issues faced.
+  - Supports all machine learning, SQL, BI and streaming use cases
+  - Operates on one security and governance model for all data assets on all clouds
+  - An open and reliable data platform to efficiently handle all data types.
+- **Data Intelligence**
+  - The process of using AI systems to learn understand and reason on organisation's data
+  - This enables the creation of custom AI applications and democratizing access to data across the enterprise.
+  - Data intelligence works by utilising both generative AI and traditional AI models to develop a comprehensive understanding of the organisation's data estate, including the data itself and its usage.
+  - This is done by analysing signals captured across the estate, including data catalog(s), SQL queries, documentation, etc.
+  - By taking this approach, this allows a nuanced approach and more accurate answers to queries.
+- The data intelligence and lakehouse platforms allow the Data intelligence platform to become established within organisations.
